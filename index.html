@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webルーレットアプリ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="roulette-section">
+        <div class="wheel-wrapper">
+          <canvas id="wheelCanvas"></canvas>
+
+          <div class="pointer"></div>
+
+          <button id="spinBtn" class="spin-btn">START</button>
+        </div>
+
+        <div class="result-area">
+          <h2 id="resultText">結果：ここに表示</h2>
+        </div>
+      </div>
+
+      <div class="control-section">
+        <h3>アイテム設定</h3>
+        <p class="description">1行に1つ項目を入力してください</p>
+
+        <textarea
+          id="itemInput"
+          rows="10"
+          placeholder="項目を入力..."
+        ></textarea>
+
+        <div class="button-group">
+          <button id="updateBtn" class="action-btn primary">反映</button>
+          <button id="resetBtn" class="action-btn secondary">リセット</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
